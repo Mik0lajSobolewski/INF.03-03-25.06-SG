@@ -1,0 +1,53 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding-left: 0;
+    font-family: Roboto, Arial, sans-serif;
+    text-align: center;
+}
+body {
+    background-color: LightCyan;
+}
+header, footer {
+    background-color: steelblue;
+    color: white;
+    padding: 10px;
+}
+table {
+    border: 1px solid steelblue;
+    width: 70%;
+    margin: 0 auto;
+}
+tr:hover {
+    background-color: steelblue;
+    color: white;
+}
+main {
+    display: flex;
+    flex-wrap: wrap;
+}
+article {
+    padding-top: 40px;
+    margin: 1%;
+    width: 30%;
+}
+@media (max-width: 799px) {
+    article {
+        width: 98%;          /* na małych ekranach zmień na 98% */
+    }
+}
+#lewo {
+    background-color: dodgerblue;
+}
+#srodek {
+    background-color: limegreen;
+}
+#prawo {
+    background-color: darkorchid;
+}
+img {
+    width: 70%;
+}
+p {
+    padding: 20px;
+}
